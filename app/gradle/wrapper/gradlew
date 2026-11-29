@@ -1,0 +1,17 @@
+#!/bin/sh
+set -e
+
+GRADLE_VERSION="8.7"
+GRADLE_ZIP_URL="https://services.gradle.org/distributions/gradle-${GRADLE_VERSION}-bin.zip"
+GRADLE_HOME_DIR="${HOME}/.gradle/wrapper/dists/gradle-${GRADLE_VERSION}-bin"
+
+if [ ! -d "$GRADLE_HOME_DIR" ]; then
+  mkdir -p "$GRADLE_HOME_DIR"
+  TMP_ZIP="/tmp/gradle-${GRADLE_VERSION}-bin.zip"
+  curl -fsSL "$GRADLE_ZIP_URL" -o "$TMP_ZIP"
+  unzip -q -o "$TMP_ZIP" -d "$GRADLE_HOME_DIR"
+  rm -f "$TMP_ZIP"
+fi
+
+GRADLE_BIN=$(find "$GRADLE_HOME_DIR" -maxdepth 3 -name "gradle" -type f | head -n 1)
+exec "$GRADLE_BIN" "$@"
