@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Turbo Click - Rules"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:paddingBottom="12dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Minimum Amount (Compulsory)"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/etMinAmount"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="e.g. 150"
+            android:inputType="numberDecimal"
+            android:layout_marginBottom="12dp" />
+
+        <Switch
+            android:id="@+id/swPickupKm"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Max Pickup Distance (KM)" />
+
+        <EditText
+            android:id="@+id/etMaxPickupKm"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Max pickup km (e.g. 3.0)"
+            android:inputType="numberDecimal"
+            android:layout_marginBottom="12dp" />
+
+        <Switch
+            android:id="@+id/swDropKm"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Max Drop Distance (KM)" />
+
+        <EditText
+            android:id="@+id/etMaxDropKm"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Max drop km (e.g. 20.0)"
+            android:inputType="numberDecimal"
+            android:layout_marginBottom="12dp" />
+
+        <Switch
+            android:id="@+id/swWorkZone"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Work Zone Filter" />
+
+        <EditText
+            android:id="@+id/etWorkZone"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Allowed zones (comma separated)"
+            android:inputType="text"
+            android:layout_marginBottom="12dp" />
+
+        <Switch
+            android:id="@+id/swFixPrice"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Accept Fix Price Only"
+            android:layout_marginBottom="12dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Target Button Text (Moving Accept)"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/etTargetText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Accept"
+            android:inputType="text"
+            android:layout_marginBottom="12dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Scan Interval (ms)"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/etScanInterval"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="400"
+            android:inputType="number"
+            android:layout_marginBottom="16dp" />
+
+        <Button
+            android:id="@+id/btnSaveRules"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Save Rules" />
+
+        <TextView
+            android:id="@+id/tvStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text=""
+            android:paddingTop="12dp"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+</ScrollView>
